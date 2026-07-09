@@ -151,6 +151,7 @@ php artisan route:list | grep -iE 'weathermap|wmng'
 ## Documentation
 
 - [Installation Guide](INSTALL.md) — detailed setup, Docker, demo mode, and troubleshooting
+- [Migration Guide](docs/MIGRATION.md) — import maps from the legacy PHP Weathermap plugin
 - [Deployment Guide](DEPLOYMENT.md)
 - [API Documentation](API.md)
 - [Embed Viewer Guide](docs/EMBED.md)

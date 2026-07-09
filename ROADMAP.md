@@ -293,7 +293,7 @@ This release closes the biggest gaps vs legacy weathermap tools and native Libre
 
 - [ ] **Config file import/export** *(portable map definitions)*
   - Export maps to JSON or legacy `.conf` text format for version control, scripting, and migration.
-  - Import maps from config files (enables migration from legacy PHP Weathermap).
+  - [x] Import maps from legacy PHP Weathermap `.conf` files via `bin/convert-legacy-map.php` → WeathermapNG import JSON. See [docs/MIGRATION.md](docs/MIGRATION.md).
   - *Not visual export — enables portability and automation.*
 
 - [ ] **Scheduled Reports**
